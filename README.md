@@ -4,7 +4,7 @@ Proxy behind some webpage APIs, used for add headers which banned by browsers, l
 
 ## Link
 
-https://api-proxy.vince-g.xyz
+https://vapipro.netlify.app
 
 ## APIs
 
